@@ -1,3 +1,13 @@
+
+.filter-bar { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; align-items: center; }
+.filter-bar input, .filter-bar select, .filter-bar button { padding: .45rem .6rem; }
+.notice { background: #fff3cd; border: 1px solid #ffe69c; color: #664d03; padding: .6rem 1.4rem; border-radius: 6px; }
+.result-meta { color: #555; font-size: .95rem; }
+.card small { display: block; color: #555; margin-top: .25rem; font-size: .8rem; }
+.pagination { display: flex; gap: .4rem; margin: 1.5rem 0; justify-content: center; }
+.pagination a, .pagination span { padding: .4rem .75rem; border: 1px solid #ccc; border-radius: 4px; text-decoration: none; }
+.pagination .active { font-weight: bold; background: #222; color: #fff; border-color: #222; }
+
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,sans-serif;background:#faf6ef;color:#2b211b}
 header{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;padding:1rem;background:#2b211b}
@@ -14,3 +24,4 @@ img,.noimg{width:100%;aspect-ratio:4/3;object-fit:cover}
 .tag{display:inline-block;padding:.2rem .6rem;border:1px solid #9b3d24;border-radius:99px}
 footer{text-align:center;padding:2rem}
 .brand img{width:auto;height:48px;aspect-ratio:auto;vertical-align:middle;background:#fff;border-radius:6px}
+
