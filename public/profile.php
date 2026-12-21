@@ -127,4 +127,4 @@ require_once __DIR__ . '/../includes/header.php';
         <button type="submit">Log Out</button>
     </form>
 </section>
-<?php require_once __DIR__ . '/../includes/footer.php'; ?>
+<?php require_once __DIR__ . '/../includes/footer.php'; ?> 

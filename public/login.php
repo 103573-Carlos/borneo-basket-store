@@ -73,4 +73,4 @@ require_once __DIR__ . '/../includes/header.php';
     </form>
     <p>New here? <a href="register.php">Create an account</a></p>
 </section>
-<?php require_once __DIR__ . '/../includes/footer.php'; ?>
+<?php require_once __DIR__ . '/../includes/footer.php'; ?> 

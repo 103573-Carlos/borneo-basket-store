@@ -26,4 +26,4 @@ function verify_csrf(?string $token): void {
         http_response_code(403);
         exit('Invalid or missing CSRF token.');
     }
-}
+} 
